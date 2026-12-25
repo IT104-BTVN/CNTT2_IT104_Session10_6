@@ -1,10 +1,4 @@
-# Nhật ký giữ - sửa - loại bỏ: trang Tất Sọc Vui
----
 
-### 3. Tệp `nhat_ky.md` (Nhật ký giữ - sửa - loại bỏ)
-Em nhớ điền Họ tên và Lớp của em vào đầu tệp trước khi nộp nhé!
-
-```markdown
 # Nhật ký giữ - sửa - loại bỏ: trang Tất Sọc Vui
 
 Họ tên: Lê Hồ Thanh Thảo
